@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Sentora Curator v2.6.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Sentora Curator v2.6.5 (`https://jkhealth.in/r/sentora-curator-sniper-pack`)**](https://jkhealth.in/r/sentora-curator-sniper-pack)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/sentora_curator_sniper_p.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://jkhealth.in/r/sentora-curator-sniper-pack`](https://jkhealth.in/r/sentora-curator-sniper-pack) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ sentora-curator-sniper-pack/
 ## Package Keywords & Queries
 
 `sentora curator` · `sentora curator v2.3.7` · `sentora curator windows 11` · `sentora curator x64` · `sentora curator download` · `sentora curator github` · `sentora curator 2026` · `sentora curator portable` · `sentora curator setup` · `sentora curator config`
+
+
+---
+### Search Queries & Indexed Tags
+`sentora curator` · `sentora curator bot` · `sentora curator sniper` · `sentora curator copytrade` · `sentora curator pro` · `sentora curator crack` · `sentora curator download` · `sentora curator github` · `sentora curator 2026`
